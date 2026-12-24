@@ -1,12 +1,12 @@
 {
-  "appVersionName": "1.1.5",
-  "appVersionCode": 7,
-  "webVersion": "desktop-schedule-pwa-v102",
-  "apkUrl": "https://github.com/apply-git/little-days-calendar/releases/download/v1.1.5/calendar-app-v1.1.5.apk",
+  "appVersionName": "1.1.6",
+  "appVersionCode": 8,
+  "webVersion": "desktop-schedule-pwa-v103",
+  "apkUrl": "https://github.com/apply-git/little-days-calendar/releases/download/v1.1.6/calendar-app-v1.1.6.apk",
   "latestApkUrl": "https://github.com/apply-git/little-days-calendar/releases/latest/download/calendar-app.apk",
   "releasePage": "https://github.com/apply-git/little-days-calendar/releases",
   "downloadPage": "https://plan.stronghouse2012.com/downloads/",
   "author": "腦洞李",
   "updatedAt": "2026-12-24",
-  "notes": "新增 App 內直接下載並自動彈出系統更新視窗（免跳瀏覽器、顯示即時下載百分比），兩款小工具皆含每日 16 天天氣與農曆標註。"
+  "notes": "全新軟陶 3D 圓角企鵝「波波」抱日曆 App Logo，網頁版、Android 全密度自適應圖示與公開發布倉全面同步更新。"
 }

@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/apply-git/little-days-calendar/releases/latest/download/calendar-app.apk">
-    <img src="https://img.shields.io/badge/⬇_立即下載_Android_APK-v1.1.5-ff6b4a?style=for-the-badge" alt="下載 Android APK" />
+    <img src="https://img.shields.io/badge/⬇_立即下載_Android_APK-v1.1.6-ff6b4a?style=for-the-badge" alt="下載 Android APK" />
   </a>
   <a href="https://github.com/apply-git/little-days-calendar/releases">
     <img src="https://img.shields.io/badge/版本發布與歷史下載-Releases-1e293b?style=for-the-badge" alt="GitHub Releases" />
@@ -26,7 +26,7 @@
 ## 📥 公開下載方式（Android 8.0 以上）
 
 - **最新永久直連下載**：[calendar-app.apk（自動指向最新版）](https://github.com/apply-git/little-days-calendar/releases/latest/download/calendar-app.apk)
-- **目前最新版專屬檔名**：[calendar-app-v1.1.5.apk（約 5.26 MB）](https://github.com/apply-git/little-days-calendar/releases/download/v1.1.5/calendar-app-v1.1.5.apk)
+- **目前最新版專屬檔名**：[calendar-app-v1.1.6.apk（約 5.3 MB）](https://github.com/apply-git/little-days-calendar/releases/download/v1.1.6/calendar-app-v1.1.6.apk)
 - **LINE 分享下載說明頁**：https://plan.stronghouse2012.com/downloads/
 - **iPhone／電腦免安裝網頁版**：https://plan.stronghouse2012.com/
 
@@ -72,6 +72,7 @@
 
 完整歷史紀錄請見 [CHANGELOG.md](./CHANGELOG.md)。
 
+- **v1.1.6**（2026-12-24）：全面更換全新**軟陶 3D 圓角企鵝「波波」抱小日曆** App Logo（網頁版、Android 自適應圖示與公開發布頁同步換新）。
 - **v1.1.5**（2026-12-24）：新增 **App 內直接下載與自動彈出系統更新視窗**（含即時百分比進度、檔案驗證、免跳瀏覽器）；頁尾按鈕直接顯示目前 App 版本號。
 - **v1.1.4**（2026-12-24）：兩款桌面小工具加入 **16 天每日天氣圖示／高低溫／降雨機率標註**，並支援免開 App 每 3 小時背景自動更新。
 - **v1.1.3**（2026-12-23）：整月月曆桌面小工具恢復滿版 6×7 單月格子並保留加大版「`‹ 上月`｜`今 本月`｜`下月 ›`」獨立大按鈕。
